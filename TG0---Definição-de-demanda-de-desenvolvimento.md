@@ -7,7 +7,7 @@ O objetivo dessa demanda será facilitar a vida usuário ao fazer uma busca do m
 ### **3. A descrição sucinta do produto de software que será produzido**
 Nosso produto será um desenvolvimento web onde o usuário irá responder algumas perguntas sobre o que ele precisa que seu computador tenha e seu orçamento e ao final dessa pesquisa, nosso algoritmo retornará as melhores peças e seus respectivos preços para o consumidor.
 
-### **4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto **
+### **4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto**
 O cliente pode ser qualquer um que deseja montar um computador e esta buscando o melhor custo beneficios
 
 ### **5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto**
