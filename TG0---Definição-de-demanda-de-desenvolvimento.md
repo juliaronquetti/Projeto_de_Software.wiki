@@ -14,7 +14,7 @@ O cliente pode ser qualquer um que deseja montar um computador e está buscando 
 A princípio nossa principal etapa é estudar porque um usuário gostaria de montar e obter um computador e com isso pesquisar mais afundo sobre montagem de computadores e ao fim pesquisar os melhores preços de suas peças.
 
 ### **6. Descreva quais recursos a equipe dispõe para este desenvolvimento**
-A equipe dispoe de 4 alunos que irão implementar o projeto, seus conhecimentos, livros e informações que poderão ser encontradas na internet
+A equipe dispõe de 4 alunos que irão implementar o projeto, com seus conhecimentos, livros e informações que poderão ser encontradas na internet.
 
 ### **7. Identifique os principais critérios de qualidade para o produto**
 O site deverá ser intuitivo, eficiente com uma resposta rápida e confiável.
