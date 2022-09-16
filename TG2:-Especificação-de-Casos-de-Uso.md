@@ -1,0 +1,1 @@
+Link excel especificação caso de uso: https://docs.google.com/spreadsheets/d/1860ZR7swbh5QyXOyyuG0dCSk4rl23Kp9/edit?usp=sharing&ouid=110216974883067889062&rtpof=true&sd=true
